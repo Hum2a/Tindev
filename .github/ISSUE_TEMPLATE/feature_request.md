@@ -1,17 +1,23 @@
 ---
-name: Feature Request
-about: Suggest a new feature for Tindev
+name: Feature request
+about: Suggest an improvement to Tindev
+title: ""
 labels: enhancement
+assignees: Hum2a
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is.
+## Problem
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+What is difficult or missing today?
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+## Proposal
 
-**Additional context**
-Add any other context or screenshots about the feature request here. 
+What should Tindev do instead?
+
+## Alternatives
+
+Other approaches you considered.
+
+## Context
+
+Who this is for (developer, client, or both), and any screenshots or references. Matching and chat are not implemented yet; say if this request depends on them.

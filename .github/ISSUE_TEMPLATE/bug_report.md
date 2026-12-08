@@ -1,29 +1,36 @@
 ---
-name: Bug Report
-about: Report a bug to help us improve Tindev
+name: Bug report
+about: Something in Tindev does not work as described
+title: ""
 labels: bug
+assignees: Hum2a
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+## What happened
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '...'
-3. Scroll down to '...'
-4. See error
+A clear description of the bug.
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+## Steps to reproduce
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
+1. 
+2. 
+3. 
 
-**Environment (please complete the following information):**
-- OS: [e.g. Windows, MacOS, Linux]
-- Browser [e.g. Chrome, Safari]
-- Version [e.g. 22]
+## Expected behaviour
 
-**Additional context**
-Add any other context about the problem here. 
+What you expected to happen.
+
+## Environment
+
+- OS:
+- Browser and version:
+- Node.js version (for setup issues):
+- Signed in with email or Google:
+
+## Screenshots or console output
+
+Paste relevant browser console output. Do not include Firebase API keys, tokens, or `.env` values.
+
+## Anything else
+
+Links to related issues, or whether this is a first-time local setup problem.

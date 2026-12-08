@@ -1,41 +1,44 @@
 # Contributing to Tindev
 
-Thank you for your interest in contributing to Tindev! We welcome all contributions to make this project better for everyone.
+Thanks for helping improve Tindev. The project is maintained by [Humza Butt](https://github.com/Hum2a).
 
-## How to Contribute
-- **Fork the repository** and create your branch from `main`.
-- **Clone your fork** and set up the project locally.
-- **Make your changes** with clear, descriptive commit messages.
-- **Test your changes** before submitting a pull request.
-- **Submit a pull request** (PR) to the `main` branch. Please describe your changes and reference any related issues.
+## Before you start
 
-## Code Style
-- Use [Prettier](https://prettier.io/) and [ESLint](https://eslint.org/) for formatting and linting.
-- Use TypeScript for all React components.
-- Use CSS Modules for styling.
-- Write clear, maintainable, and well-documented code.
+- Read the [Code of Conduct](CODE_OF_CONDUCT.md).
+- Search [existing issues](https://github.com/Hum2a/Tindev/issues) so you do not duplicate a report.
+- For security issues, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
-## Pull Requests
-- Keep PRs focused and small. Large PRs are harder to review.
-- Reference related issues in your PR description (e.g., `Closes #123`).
-- Ensure all checks pass before requesting a review.
-- Be responsive to feedback and make requested changes promptly.
+## Local setup
+
+1. Fork the repository and clone your fork.
+2. Follow [Getting started](README.md#getting-started) and [docs/development.md](docs/development.md).
+3. Create a branch from `master`.
+
+```bash
+git checkout master
+git pull
+git checkout -b your-change
+```
+
+## Making a change
+
+- Keep the pull request focused on one change.
+- Use TypeScript for React components and CSS Modules for new styles, matching the files under `client/src`.
+- Do not commit `.env`, `.env.local`, or Firebase credentials.
+- Run `npm test -- --watchAll=false` from `client/` when you touch behaviour covered by tests.
+
+Commit messages should be short and specific. [Conventional Commits](https://www.conventionalcommits.org/) are a good fit:
+
+- `feat: add spoken-language proficiency labels`
+- `fix: keep the role picker in sync after sign-out`
+- `docs: describe Firestore rules`
+
+## Pull requests
+
+Open the pull request against `master`. Fill in the template and link a related issue when there is one (`Closes #123`).
+
+[Humza Butt](https://github.com/Hum2a) is the code owner for the repository (see `.github/CODEOWNERS`).
 
 ## Issues
-- Search for existing issues before opening a new one.
-- Provide as much detail as possible (screenshots, logs, steps to reproduce).
-- Use clear, descriptive titles.
 
-## Commit Messages
-- Use the [Conventional Commits](https://www.conventionalcommits.org/) style:
-  - `feat: add new feature`
-  - `fix: fix a bug`
-  - `docs: update documentation`
-  - `refactor: code refactoring`
-  - `test: add or update tests`
-
-## Community
-- Be respectful and inclusive. See our [Code of Conduct](CODE_OF_CONDUCT.md).
-- For questions, open a discussion or email team@tindev.app.
-
-Thank you for helping make Tindev awesome! 🚀 
+Use the bug or feature templates. Include the browser, what you expected, and what happened. Screenshots help for layout bugs.
